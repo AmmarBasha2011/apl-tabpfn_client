@@ -1,0 +1,20 @@
+{
+  "name": "tabpfn_client",
+  "package": "tabpfn-client",
+  "version": "1.0.0",
+  "title": "مكتبة tabpfn_client للغة APL",
+  "description": "مكتبة tabpfn_client للغة APL. كلمات عربية للغة APL تلف حزمة tabpfn_client.",
+  "entry": "tabpfn_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tabpfn-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tabpfn_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tabpfn_client"
+}
