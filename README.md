@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة tabpfn_client للغة APL
 
 مكتبة tabpfn_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tabpfn_client`.
